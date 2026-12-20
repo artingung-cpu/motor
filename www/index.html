@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101827"><title>موتورنامه</title>
+<style>
+:root{color-scheme:dark;--bg:#101827;--panel:#1c293b;--accent:#f59e0b;--muted:#a9b7c9}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(145deg,#101827,#17283a);color:#f7fafc;font-family:Tahoma,Arial,sans-serif;min-height:100vh}
+header{padding:28px 20px 22px;background:radial-gradient(circle at 15% 10%,#36516a,#17283a 60%);border-bottom:1px solid #334155}
+header h1{margin:0 0 8px;font-size:27px}header p{margin:0;color:#c5d2df;font-size:14px}
+main{max-width:760px;margin:auto;padding:18px}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+button{font:inherit;cursor:pointer;border:1px solid #40536b;color:#e5edf6;background:#26364a;border-radius:13px;padding:12px 15px}
+button.active{background:var(--accent);color:#241707;border-color:var(--accent);font-weight:bold}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.card{background:var(--panel);border:1px solid #33465d;border-radius:17px;padding:17px;text-align:right;min-height:120px}
+.card h3{margin:0 0 9px;color:#ffd27a}.card p{margin:0;color:var(--muted);font-size:13px;line-height:1.9}
+.detail{background:var(--panel);border:1px solid #40536b;border-radius:18px;padding:20px;line-height:2}
+.detail h2{color:#ffd27a}.detail h3{font-size:16px;color:#fbbf24;margin-bottom:2px}
+.back{margin-bottom:14px}.sound{margin-top:18px;background:#155e45;border-color:#23845f}
+footer{text-align:center;color:#8193a9;padding:25px;font-size:12px}
+</style></head>
+<body>
+<header><h1>⚙️ موتورنامه</h1><p>راهنمای تعاملی موتور خودرو، موتورسیکلت و گیربکس</p></header>
+<main><nav class="tabs" id="tabs"></nav><section id="content"></section></main><footer>موتورنامه · دانش فنی به زبان ساده</footer>
+<script>
+const data={
+basics:{label:'مبانی موتور',items:[
+['موتور چهارزمانه','چرخهٔ مکش، تراکم، احتراق و تخلیه در دو دور میل‌لنگ کامل می‌شود.','سوپاپ ورودی مخلوط هوا و سوخت را وارد می‌کند؛ پیستون آن را متراکم می‌کند؛ شمع جرقه می‌زند و گازهای حاصل پیستون را به پایین می‌رانند.'],
+['پیستون و سیلندر','پیستون درون سیلندر حرکت رفت‌وبرگشتی دارد.','حرکت پیستون از طریق شاتون به میل‌لنگ منتقل می‌شود و به حرکت چرخشی تبدیل می‌گردد.'],
+['میل‌لنگ','حرکت خطی پیستون‌ها را به چرخش تبدیل می‌کند.','فلایویل به یکنواخت شدن چرخش کمک می‌کند و لرزش پیچشی را کاهش می‌دهد.']]},
+car:{label:'موتور خودرو',items:[
+['چهار سیلندر خطی','چهار سیلندر در یک ردیف قرار دارند؛ طراحی رایج و اقتصادی.','ساختار ساده، هزینهٔ نگهداری مناسب و ابعاد جمع‌وجور از مزیت‌های آن است.'],
+['V6','شش سیلندر در دو ردیف زاویه‌دار قرار گرفته‌اند.','در حجم کمتر، قدرت و نرمی بیشتری نسبت به بسیاری از موتورهای چهارسیلندر ارائه می‌دهد.'],
+['توربوشارژر','با استفاده از انرژی گازهای خروجی، هوای بیشتری وارد موتور می‌کند.','هوای فشرده امکان تزریق سوخت بیشتر و تولید توان بالاتر را فراهم می‌کند؛ خنک‌کاری و روغن‌کاری صحیح مهم است.']]},
+bike:{label:'موتور سیکلت',items:[
+['تک‌سیلندر','ساختار ساده، وزن کم و گشتاور مناسب در دور پایین.','در بسیاری از موتورسیکلت‌های شهری و آفرود سبک استفاده می‌شود.'],
+['دو سیلندر موازی','دو سیلندر کنار هم و در یک بلوک قرار می‌گیرند.','تعادل خوبی میان قدرت، وزن، ابعاد و هزینه ایجاد می‌کند.'],
+['V-Twin','دو سیلندر با زاویهٔ V نسبت به هم قرار دارند.','گشتاور و صدای خاص آن در برخی موتورسیکلت‌های کروزر و اسپرت محبوب است.']]},
+gear:{label:'گیربکس',items:[
+['دستی','راننده با کلاچ و دسته‌دنده نسبت دنده را انتخاب می‌کند.','کلاچ اتصال موتور به گیربکس را موقتاً قطع می‌کند تا تعویض دنده نرم‌تر انجام شود.'],
+['اتوماتیک','تعویض دنده با کنترل سامانهٔ هیدرولیکی و الکترونیکی انجام می‌شود.','راحتی رانندگی در ترافیک از مزیت‌های اصلی آن است.'],
+['CVT','نسبت انتقال نیرو به‌صورت پیوسته تغییر می‌کند.','دو پولی با قطر مؤثر متغیر و تسمه یا زنجیر، نسبت انتقال را تنظیم می‌کنند.']]}
+};
+let section='basics';
+const tabs=document.getElementById('tabs'),content=document.getElementById('content');
+function beep(){try{const C=window.AudioContext||window.webkitAudioContext;if(!C)return;const c=new C(),o=c.createOscillator(),g=c.createGain();o.type='sine';o.frequency.value=660;g.gain.setValueAtTime(.0001,c.currentTime);g.gain.exponentialRampToValueAtTime(.12,c.currentTime+.015);g.gain.exponentialRampToValueAtTime(.0001,c.currentTime+.16);o.connect(g);g.connect(c.destination);o.start();o.stop(c.currentTime+.17);o.onended=()=>c.close()}catch(e){}}
+function showList(){content.className='cards';content.innerHTML=data[section].items.map((x,i)=>'<button class="card" data-item="'+i+'"><h3>'+x[0]+'</h3><p>'+x[1]+'</p></button>').join('')}
+function render(){tabs.innerHTML=Object.entries(data).map(([k,v])=>'<button data-tab="'+k+'" class="'+(k===section?'active':'')+'">'+v.label+'</button>').join('');showList()}
+tabs.addEventListener('click',e=>{const b=e.target.closest('[data-tab]');if(!b)return;beep();section=b.dataset.tab;render()});
+content.addEventListener('click',e=>{const b=e.target.closest('[data-item]');if(!b)return;beep();const x=data[section].items[+b.dataset.item];content.className='';content.innerHTML='<div class="detail"><button class="back" id="back">← بازگشت</button><h2>'+x[0]+'</h2><p>'+x[1]+'</p><h3>نحوهٔ کار</h3><p>'+x[2]+'</p><button class="sound" id="sound">🔊 پخش صدای کلیک</button></div>';document.getElementById('back').onclick=()=>{beep();showList()};document.getElementById('sound').onclick=beep});
+render();
+</script></body></html>
