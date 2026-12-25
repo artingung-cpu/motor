@@ -37,7 +37,7 @@ jobs:
 
           android {
               defaultConfig {
-                  minSdk 23
+                  minSdk 26
                   targetSdk 35
               }
               signingConfigs {
