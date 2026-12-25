@@ -30,12 +30,16 @@ jobs:
         run: npx cap add android
       - name: Sync web assets
         run: npx cap sync android
-      - name: Configure compatible APK signing
+      - name: Configure APK signing and install flags
         working-directory: android
         run: |
           cat >> app/build.gradle <<'GRADLE'
 
           android {
+              defaultConfig {
+                  minSdk 23
+                  targetSdk 35
+              }
               signingConfigs {
                   debug {
                       enableV1Signing true
@@ -49,14 +53,20 @@ jobs:
               }
           }
           GRADLE
-      - name: Build debug APK
+      - name: Build APK
         working-directory: android
         run: chmod +x gradlew && ./gradlew --no-daemon clean assembleDebug
-      - name: Verify APK signature
-        run: $ANDROID_HOME/build-tools/36.0.0/apksigner verify --verbose --print-certs android/app/build/outputs/apk/debug/app-debug.apk
-      - name: Upload APK
+      - name: Verify APK alignment and signature
+        run: |
+          APK=android/app/build/outputs/apk/debug/app-debug.apk
+          $ANDROID_HOME/build-tools/36.0.0/zipalign -c -v 4 "$APK"
+          $ANDROID_HOME/build-tools/36.0.0/apksigner verify --verbose --print-certs "$APK"
+          test -s "$APK"
+      - name: Rename APK
+        run: cp android/app/build/outputs/apk/debug/app-debug.apk Motornameh-v2.apk
+      - name: Upload installable APK
         uses: actions/upload-artifact@v4
         with:
-          name: motornameh-apk-verified
-          path: android/app/build/outputs/apk/debug/app-debug.apk
+          name: motornameh-v2-apk
+          path: Motornameh-v2.apk
           retention-days: 7
