@@ -2,51 +2,107 @@
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#101827"><title>موتورنامه</title>
+<meta name="theme-color" content="#0b1220"><title>موتورنامه | دانشنامه موتورسیکلت</title>
 <style>
-:root{color-scheme:dark;--bg:#101827;--panel:#1c293b;--accent:#f59e0b;--muted:#a9b7c9}
-*{box-sizing:border-box}body{margin:0;background:linear-gradient(145deg,#101827,#17283a);color:#f7fafc;font-family:Tahoma,Arial,sans-serif;min-height:100vh}
-header{padding:28px 20px 22px;background:radial-gradient(circle at 15% 10%,#36516a,#17283a 60%);border-bottom:1px solid #334155}
-header h1{margin:0 0 8px;font-size:27px}header p{margin:0;color:#c5d2df;font-size:14px}
-main{max-width:760px;margin:auto;padding:18px}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
-button{font:inherit;cursor:pointer;border:1px solid #40536b;color:#e5edf6;background:#26364a;border-radius:13px;padding:12px 15px}
-button.active{background:var(--accent);color:#241707;border-color:var(--accent);font-weight:bold}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
-.card{background:var(--panel);border:1px solid #33465d;border-radius:17px;padding:17px;text-align:right;min-height:120px}
-.card h3{margin:0 0 9px;color:#ffd27a}.card p{margin:0;color:var(--muted);font-size:13px;line-height:1.9}
-.detail{background:var(--panel);border:1px solid #40536b;border-radius:18px;padding:20px;line-height:2}
-.detail h2{color:#ffd27a}.detail h3{font-size:16px;color:#fbbf24;margin-bottom:2px}
-.back{margin-bottom:14px}.sound{margin-top:18px;background:#155e45;border-color:#23845f}
-footer{text-align:center;color:#8193a9;padding:25px;font-size:12px}
+:root{color-scheme:dark;--bg:#0b1220;--panel:#151f30;--panel2:#1d2a3e;--line:#304158;--gold:#ffb52e;--muted:#a8b6c9;--green:#35c58a}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#263d57 0,transparent 45%),var(--bg);color:#f5f7fb;font-family:Tahoma,Arial,sans-serif;min-height:100vh}
+header{padding:27px 18px 23px;background:linear-gradient(120deg,#182a40,#101827 70%);border-bottom:1px solid var(--line)}
+.wrap{max-width:980px;margin:auto}header .top{display:flex;align-items:center;gap:13px}header .logo{font-size:36px}h1{font-size:27px;margin:0 0 7px}header p{color:#bdcadd;margin:0;font-size:13px;line-height:1.8}
+main{max-width:980px;margin:auto;padding:17px}.hero{padding:17px;border:1px solid #42536b;border-radius:20px;background:linear-gradient(120deg,#253951,#172437);margin-bottom:17px}.hero strong{color:var(--gold);font-size:18px}.hero p{color:#c1ccda;font-size:13px;line-height:1.9;margin:8px 0 0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:14px}.stat{background:#101a29;border-radius:13px;padding:11px;text-align:center}.stat b{display:block;color:var(--gold);font-size:19px}.stat small{color:var(--muted);font-size:11px}
+.search{width:100%;padding:14px 15px;border:1px solid var(--line);border-radius:14px;background:#111c2b;color:white;font:inherit;margin:2px 0 13px;outline:none}.search:focus{border-color:var(--gold)}
+.tabs{display:flex;gap:8px;overflow:auto;padding:2px 0 12px}.tabs button,.filter button,.back,.action{font:inherit;cursor:pointer;border:1px solid var(--line);color:#e5edf7;background:#1a293c;border-radius:12px;padding:11px 14px;white-space:nowrap}.tabs button.active,.filter button.active{background:var(--gold);color:#201605;border-color:var(--gold);font-weight:bold}
+.filter{display:flex;gap:7px;overflow:auto;padding-bottom:14px}.filter button{font-size:12px;padding:8px 11px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.card{background:linear-gradient(145deg,#1b2a3e,#131e2d);border:1px solid var(--line);border-radius:17px;padding:16px;text-align:right;cursor:pointer;min-height:150px;transition:.15s}.card:active{transform:scale(.98)}.emoji{font-size:27px}.card h3{color:#ffd17b;margin:9px 0 7px;font-size:16px}.card p{color:var(--muted);font-size:12px;line-height:1.9;margin:0}.tag{display:inline-block;color:#9fe5c6;background:#143b32;border-radius:20px;padding:4px 9px;font-size:10px;margin-top:10px}
+.detail{background:var(--panel);border:1px solid var(--line);border-radius:19px;padding:19px;line-height:2}.detail h2{color:var(--gold);margin:12px 0 4px}.detail h3{font-size:15px;color:#ffd17b;margin:17px 0 4px}.detail p{color:#d2dbe7;font-size:13px;margin:4px 0}.specs{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:14px 0}.spec{background:#0f1927;padding:11px;border-radius:12px}.spec small{display:block;color:var(--muted);font-size:10px}.spec b{color:#fff;font-size:13px}.back{margin-bottom:8px}.action{background:#17513f;border-color:#28775c;margin-top:12px}.empty{color:var(--muted);text-align:center;padding:35px}
+footer{text-align:center;color:#74869e;padding:24px 10px;font-size:11px;line-height:1.8}
 </style></head>
 <body>
-<header><h1>⚙️ موتورنامه</h1><p>راهنمای تعاملی موتور خودرو، موتورسیکلت و گیربکس</p></header>
-<main><nav class="tabs" id="tabs"></nav><section id="content"></section></main><footer>موتورنامه · دانش فنی به زبان ساده</footer>
+<header><div class="wrap top"><div class="logo">🏍️</div><div><h1>موتورنامه</h1><p>دانشنامهٔ موتورسیکلت‌های جهان، انجین‌ها و فناوری موتور</p></div></div></header>
+<main>
+<section class="hero"><strong>دنیای موتورها را کشف کن</strong><p>از سوپربایک‌های پرسرعت تا موتورهای شهری و آفرود؛ با مشخصات فنی، آشنایی با برندها، انواع انجین و آموزش قطعات داخلی.</p><div class="stats"><div class="stat"><b id="bikeCount">۲۴+</b><small>مدل منتخب</small></div><div class="stat"><b>۶</b><small>دسته آموزشی</small></div><div class="stat"><b>۱۰۰٪</b><small>فارسی</small></div></div></section>
+<input id="search" class="search" placeholder="🔎 جست‌وجوی نام موتور، برند یا نوع انجین..." autocomplete="off">
+<nav class="tabs" id="tabs"></nav><div class="filter" id="filters"></div><section id="content"></section>
+</main><footer>موتورنامه · دانشنامه آموزشی موتورسیکلت<br>مشخصات مدل‌ها ممکن است با سال ساخت و بازار عرضه تفاوت داشته باشد.</footer>
 <script>
-const data={
-basics:{label:'مبانی موتور',items:[
-['موتور چهارزمانه','چرخهٔ مکش، تراکم، احتراق و تخلیه در دو دور میل‌لنگ کامل می‌شود.','سوپاپ ورودی مخلوط هوا و سوخت را وارد می‌کند؛ پیستون آن را متراکم می‌کند؛ شمع جرقه می‌زند و گازهای حاصل پیستون را به پایین می‌رانند.'],
-['پیستون و سیلندر','پیستون درون سیلندر حرکت رفت‌وبرگشتی دارد.','حرکت پیستون از طریق شاتون به میل‌لنگ منتقل می‌شود و به حرکت چرخشی تبدیل می‌گردد.'],
-['میل‌لنگ','حرکت خطی پیستون‌ها را به چرخش تبدیل می‌کند.','فلایویل به یکنواخت شدن چرخش کمک می‌کند و لرزش پیچشی را کاهش می‌دهد.']]},
-car:{label:'موتور خودرو',items:[
-['چهار سیلندر خطی','چهار سیلندر در یک ردیف قرار دارند؛ طراحی رایج و اقتصادی.','ساختار ساده، هزینهٔ نگهداری مناسب و ابعاد جمع‌وجور از مزیت‌های آن است.'],
-['V6','شش سیلندر در دو ردیف زاویه‌دار قرار گرفته‌اند.','در حجم کمتر، قدرت و نرمی بیشتری نسبت به بسیاری از موتورهای چهارسیلندر ارائه می‌دهد.'],
-['توربوشارژر','با استفاده از انرژی گازهای خروجی، هوای بیشتری وارد موتور می‌کند.','هوای فشرده امکان تزریق سوخت بیشتر و تولید توان بالاتر را فراهم می‌کند؛ خنک‌کاری و روغن‌کاری صحیح مهم است.']]},
-bike:{label:'موتور سیکلت',items:[
-['تک‌سیلندر','ساختار ساده، وزن کم و گشتاور مناسب در دور پایین.','در بسیاری از موتورسیکلت‌های شهری و آفرود سبک استفاده می‌شود.'],
-['دو سیلندر موازی','دو سیلندر کنار هم و در یک بلوک قرار می‌گیرند.','تعادل خوبی میان قدرت، وزن، ابعاد و هزینه ایجاد می‌کند.'],
-['V-Twin','دو سیلندر با زاویهٔ V نسبت به هم قرار دارند.','گشتاور و صدای خاص آن در برخی موتورسیکلت‌های کروزر و اسپرت محبوب است.']]},
-gear:{label:'گیربکس',items:[
-['دستی','راننده با کلاچ و دسته‌دنده نسبت دنده را انتخاب می‌کند.','کلاچ اتصال موتور به گیربکس را موقتاً قطع می‌کند تا تعویض دنده نرم‌تر انجام شود.'],
-['اتوماتیک','تعویض دنده با کنترل سامانهٔ هیدرولیکی و الکترونیکی انجام می‌شود.','راحتی رانندگی در ترافیک از مزیت‌های اصلی آن است.'],
-['CVT','نسبت انتقال نیرو به‌صورت پیوسته تغییر می‌کند.','دو پولی با قطر مؤثر متغیر و تسمه یا زنجیر، نسبت انتقال را تنظیم می‌کنند.']]}
-};
-let section='basics';
-const tabs=document.getElementById('tabs'),content=document.getElementById('content');
-function beep(){try{const C=window.AudioContext||window.webkitAudioContext;if(!C)return;const c=new C(),o=c.createOscillator(),g=c.createGain();o.type='sine';o.frequency.value=660;g.gain.setValueAtTime(.0001,c.currentTime);g.gain.exponentialRampToValueAtTime(.12,c.currentTime+.015);g.gain.exponentialRampToValueAtTime(.0001,c.currentTime+.16);o.connect(g);g.connect(c.destination);o.start();o.stop(c.currentTime+.17);o.onended=()=>c.close()}catch(e){}}
-function showList(){content.className='cards';content.innerHTML=data[section].items.map((x,i)=>'<button class="card" data-item="'+i+'"><h3>'+x[0]+'</h3><p>'+x[1]+'</p></button>').join('')}
-function render(){tabs.innerHTML=Object.entries(data).map(([k,v])=>'<button data-tab="'+k+'" class="'+(k===section?'active':'')+'">'+v.label+'</button>').join('');showList()}
-tabs.addEventListener('click',e=>{const b=e.target.closest('[data-tab]');if(!b)return;beep();section=b.dataset.tab;render()});
-content.addEventListener('click',e=>{const b=e.target.closest('[data-item]');if(!b)return;beep();const x=data[section].items[+b.dataset.item];content.className='';content.innerHTML='<div class="detail"><button class="back" id="back">← بازگشت</button><h2>'+x[0]+'</h2><p>'+x[1]+'</p><h3>نحوهٔ کار</h3><p>'+x[2]+'</p><button class="sound" id="sound">🔊 پخش صدای کلیک</button></div>';document.getElementById('back').onclick=()=>{beep();showList()};document.getElementById('sound').onclick=beep});
+const bikes=[
+['Kawasaki Ninja H2R','کاوازاکی','سوپراسپرت','998 سی‌سی','سوپرشارژر، ۴ سیلندر خطی','موتور پیست مخصوص؛ نمونه‌ای شاخص از مهندسی پرقدرت کاوازاکی. نسخه H2R برای استفاده در پیست طراحی شده است.','🏁'],
+['Kawasaki Ninja ZX-10R','کاوازاکی','سوپراسپرت','998 سی‌سی','۴ سیلندر خطی','سوپربایک مسابقه‌ای با تمرکز بر شتاب، آیرودینامیک و کنترل در سرعت بالا.','🏁'],
+['Yamaha YZF-R1','یاماها','سوپراسپرت','998 سی‌سی','۴ سیلندر خطی کراس‌پلین','موتور اسپرت الهام‌گرفته از فناوری مسابقات؛ پاسخ گاز و هندلینگ از ویژگی‌های مهم آن هستند.','🏁'],
+['Yamaha MT-07','یاماها','نیکد','689 سی‌سی','دو سیلندر موازی CP2','نیکد شهری سبک و چابک با گشتاور قابل‌استفاده در دورهای میانی.','⚡'],
+['Yamaha Tenere 700','یاماها','ادونچر','689 سی‌سی','دو سیلندر موازی','موتورسیکلت ماجراجویی برای مسیرهای آسفالت و خاکی.','🌄'],
+['Honda CBR1000RR-R','هوندا','سوپراسپرت','حدود 1000 سی‌سی','۴ سیلندر خطی','سوپربایک هوندا با طراحی آیرودینامیک و فناوری برگرفته از مسابقات.','🏁'],
+['Honda CB650R','هوندا','نیکد','649 سی‌سی','۴ سیلندر خطی','نیکد چهارسیلندر میان‌وزن با ظاهر مینیمال و پیشرانه نرم.','⚡'],
+['Honda Africa Twin','هوندا','ادونچر','1084 سی‌سی','دو سیلندر موازی','موتور ماجراجویی مناسب سفرهای طولانی و مسیرهای متنوع.','🌄'],
+['Honda Super Cub','هوندا','شهری','حدود 125 سی‌سی','تک‌سیلندر چهارزمانه','مدلی نمادین و اقتصادی که به خاطر سادگی و دوام شهرت جهانی دارد.','🛵'],
+['Suzuki Hayabusa','سوزوکی','اسپرت تورینگ','1340 سی‌سی','۴ سیلندر خطی','موتور اسپرت تورینگ بزرگ با تمرکز بر پایداری و توان بالا.','💨'],
+['Suzuki GSX-R1000R','سوزوکی','سوپراسپرت','999 سی‌سی','۴ سیلندر خطی','سوپربایک با شاسی و پیشرانه طراحی‌شده برای عملکرد ورزشی.','🏁'],
+['Suzuki V-Strom 650','سوزوکی','ادونچر','645 سی‌سی','دو سیلندر V-Twin','موتور سفرمحور چندمنظوره برای استفاده روزانه و جاده.','🌄'],
+['BMW S 1000 RR','BMW','سوپراسپرت','999 سی‌سی','۴ سیلندر خطی','سوپربایک آلمانی با سامانه‌های الکترونیکی کمک‌راننده و عملکرد پیست.','🏁'],
+['BMW R 1300 GS','BMW','ادونچر','1300 سی‌سی','دو سیلندر باکسر','موتور ادونچر بزرگ با موتور باکسر و امکانات سفر.','🌄'],
+['BMW F 900 R','BMW','نیکد','895 سی‌سی','دو سیلندر موازی','نیکد میان‌وزن برای رفت‌وآمد و سواری جاده‌ای.','⚡'],
+['Ducati Panigale V4','دوکاتی','سوپراسپرت','1103 سی‌سی','V4','سوپربایک ایتالیایی با پیشرانه V4 و طراحی آیرودینامیک.','🏁'],
+['Ducati Monster','دوکاتی','نیکد','بسته به مدل','دو سیلندر V شکل','خانواده‌ای شناخته‌شده از موتورسیکلت‌های نیکد با طراحی عضلانی.','⚡'],
+['Ducati Multistrada V4','دوکاتی','ادونچر','1158 سی‌سی','V4','موتور سفر و ماجراجویی با تمرکز بر راحتی و فناوری.','🌄'],
+['KTM 390 Duke','KTM','نیکد','حدود 399 سی‌سی در نسل جدید','تک‌سیلندر','نیکد سبک با شخصیت اسپرت و مناسب شهر و جاده‌های پرپیچ‌وخم.','⚡'],
+['KTM 890 Adventure','KTM','ادونچر','889 سی‌سی','دو سیلندر موازی','موتور ماجراجویی با توانایی حرکت در مسیرهای ناهموار.','🌄'],
+['KTM 450 EXC-F','KTM','کراس و اندورو','حدود 450 سی‌سی','تک‌سیلندر چهارزمانه','اندوروی مسابقه‌ای سبک برای مسیرهای دشوار و خارج جاده.','🏜️'],
+['Harley-Davidson Sportster S','هارلی-دیویدسون','کروزر','1252 سی‌سی','V-Twin','کروزر مدرن با پیشرانه آب‌خنک و گشتاور بالا.','🦅'],
+['Triumph Street Triple 765','تریومف','نیکد','765 سی‌سی','۳ سیلندر خطی','نیکد اسپرت بریتانیایی با موتور سه‌سیلندر و دورگیری بالا.','⚡'],
+['Royal Enfield Classic 350','رویال انفیلد','کلاسیک','349 سی‌سی','تک‌سیلندر','موتور کلاسیک شهری با طراحی رترو و پیشرانه ساده.','🛵'],
+['Aprilia RSV4','آپریلیا','سوپراسپرت','1099 سی‌سی','V4','سوپربایک ایتالیایی با فناوری مسابقه‌ای و تمرکز بر پیست.','🏁'],
+['CFMoto 450SR','سی‌اف‌موتو','اسپرت','449 سی‌سی','دو سیلندر موازی','اسپرت میان‌رده با طراحی مدرن و مناسب شروع سواری ورزشی.','🏁'],
+['TVS Apache RTR 160','تی‌وی‌اس','شهری','حدود 160 سی‌سی','تک‌سیلندر','موتور شهری اقتصادی با طراحی اسپرت.','🛵'],
+['Bajaj Pulsar NS200','باجاج','شهری','199.5 سی‌سی','تک‌سیلندر','نیکد شهری پرطرفدار در کلاس اقتصادی و میان‌رده.','🛵']
+];
+const engines=[
+['تک‌سیلندر','یک سیلندر و یک پیستون دارد.','ساختار ساده، وزن و هزینه کمتر؛ رایج در موتورهای شهری، سبک و آفرود.','⚙️'],
+['دو سیلندر موازی','دو سیلندر کنار هم و معمولاً با میل‌لنگ مشترک قرار می‌گیرند.','تعادل خوبی میان ابعاد، قدرت، وزن و قیمت ایجاد می‌کند.','⚙️'],
+['V-Twin','دو سیلندر با زاویه‌ای به شکل V قرار گرفته‌اند.','در برخی کروزرها و موتورسیکلت‌های اسپرت استفاده می‌شود؛ صدای خاص و گشتاور مناسب از ویژگی‌های آن است.','🔩'],
+['چهار سیلندر خطی','چهار سیلندر در یک ردیف قرار دارند.','توان بالا و عملکرد نرم در دورهای زیاد؛ در بسیاری از سوپربایک‌ها دیده می‌شود.','🏁'],
+['سه سیلندر خطی','سه سیلندر در یک ردیف قرار دارند.','ترکیبی از گشتاور دور پایین دو سیلندر و دورگیری بالای چهار سیلندر ارائه می‌کند.','⚙️'],
+['باکسر','سیلندرها روبه‌روی هم و افقی قرار گرفته‌اند.','مرکز ثقل پایین‌تر و تعادل مناسب؛ در برخی مدل‌های BMW استفاده می‌شود.','🔧'],
+['دو زمانه','چرخه کاری در دو حرکت پیستون کامل می‌شود.','ساختار ساده و نسبت توان به وزن بالا؛ به روغن‌کاری و آلایندگی ویژه توجه نیاز دارد.','💨'],
+['چهار زمانه','چرخه مکش، تراکم، قدرت و تخلیه در چهار حرکت پیستون انجام می‌شود.','ساختار رایج موتورهای امروزی با بازده و کنترل آلایندگی مناسب.','🔧'],
+['برقی','از موتور الکتریکی و باتری برای تولید حرکت استفاده می‌کند.','گشتاور از دور صفر، صدای کم و نیاز کمتر به سرویس قطعات احتراقی.','🔋']
+];
+const parts=[
+['پیستون','درون سیلندر بالا و پایین می‌رود و فشار احتراق را دریافت می‌کند.','حرکت رفت‌وبرگشتی آن از طریق شاتون به میل‌لنگ منتقل می‌شود.','🔩'],
+['سیلندر','محفظه‌ای است که پیستون درون آن حرکت می‌کند.','سطح داخلی باید دقیق و مقاوم باشد تا آب‌بندی و انتقال حرارت درست انجام شود.','⚙️'],
+['رینگ پیستون','روی پیستون نصب می‌شود و فضای میان پیستون و سیلندر را آب‌بندی می‌کند.','به حفظ تراکم، کنترل روغن و انتقال گرما کمک می‌کند.','⭕'],
+['شاتون','پیستون را به میل‌لنگ متصل می‌کند.','نیروی رفت‌وبرگشتی پیستون را به نیروی چرخشی تبدیل‌پذیر منتقل می‌کند.','🔗'],
+['میل‌لنگ','حرکت خطی پیستون را به چرخش تبدیل می‌کند.','با یاتاقان‌ها و وزنه‌های تعادل کار می‌کند و نیرو را به سامانه انتقال می‌دهد.','⚙️'],
+['میل‌سوپاپ','باز و بسته شدن سوپاپ‌ها را زمان‌بندی می‌کند.','با چرخش هماهنگ با میل‌لنگ، ورود هوا و خروج گازها را کنترل می‌کند.','🔧'],
+['سوپاپ ورودی و خروجی','ورود مخلوط هوا و سوخت یا هوا و خروج گازهای سوخته را کنترل می‌کنند.','زمان‌بندی و آب‌بندی درست آن‌ها برای عملکرد موتور ضروری است.','🔩'],
+['شمع','در موتور بنزینی جرقه لازم برای احتراق را ایجاد می‌کند.','جرقه در زمان دقیق، مخلوط فشرده‌شده را مشتعل می‌کند.','⚡'],
+['انژکتور','سوخت را با مقدار و الگوی کنترل‌شده به مسیر ورودی یا محفظه احتراق می‌پاشد.','واحد کنترل الکترونیکی زمان و مقدار پاشش را تنظیم می‌کند.','💧'],
+['کلاچ','اتصال نیروی موتور به گیربکس را وصل یا قطع می‌کند.','برای شروع حرکت و تعویض دنده، انتقال نیرو را موقتاً کنترل می‌کند.','⚙️'],
+['گیربکس','نسبت دنده را برای سرعت و گشتاور موردنیاز تغییر می‌دهد.','دنده‌های پایین گشتاور چرخ را افزایش می‌دهند و دنده‌های بالا برای سرعت بیشترند.','🔧'],
+['رادیاتور','در موتورهای آب‌خنک گرما را از مایع خنک‌کننده به هوا منتقل می‌کند.','پمپ آب، ترموستات و فن در کنترل دمای موتور نقش دارند.','❄️'],
+['فیلتر هوا','گردوغبار را پیش از ورود هوا به موتور جدا می‌کند.','فیلتر کثیف می‌تواند جریان هوا و عملکرد موتور را کاهش دهد.','🌬️']
+];
+const basics=[
+['چرخه چهارزمانه','۱) مکش: پیستون پایین می‌رود و هوا یا مخلوط وارد می‌شود. ۲) تراکم: پیستون بالا می‌رود و گاز فشرده می‌شود. ۳) قدرت: احتراق پیستون را پایین می‌راند. ۴) تخلیه: گازهای سوخته خارج می‌شوند.','این چرخه در موتور چهارزمانه طی دو دور میل‌لنگ انجام می‌شود.','🔄'],
+['سیستم روغن‌کاری','روغن میان قطعات متحرک لایه‌ای محافظ ایجاد می‌کند.','پمپ روغن، فیلتر و مجراها روغن را به یاتاقان‌ها و بخش‌های لازم می‌رسانند. سطح و کیفیت روغن باید طبق دفترچه بررسی شود.','🛢️'],
+['سیستم خنک‌کاری','دمای موتور را در محدوده کاری مناسب نگه می‌دارد.','بسته به طراحی، خنک‌کاری با هوا یا مایع انجام می‌شود. داغ‌شدن بیش از حد می‌تواند آسیب جدی ایجاد کند.','❄️'],
+['توربوشارژر و سوپرشارژر','هر دو هوای بیشتری را با فشار وارد موتور می‌کنند.','توربو با انرژی گاز خروجی می‌چرخد؛ سوپرشارژر معمولاً نیروی خود را مکانیکی از موتور می‌گیرد.','💨'],
+['ABS موتورسیکلت','سامانه ترمز ضدقفل از قفل شدن چرخ هنگام ترمزگیری شدید جلوگیری می‌کند.','حسگر سرعت چرخ‌ها و واحد کنترل، فشار ترمز را تنظیم می‌کنند تا کنترل‌پذیری بهتر حفظ شود.','🛑'],
+['زنجیر و انتقال نیرو','نیروی خروجی گیربکس از طریق زنجیر، تسمه یا شفت به چرخ عقب می‌رسد.','کشش و روان‌کاری زنجیر باید طبق دستور سازنده تنظیم و بررسی شود.','⛓️']
+];
+const sections=[['bikes','موتورسیکلت‌ها'],['engines','انواع انجین'],['parts','قطعات موتور'],['learn','آموزش و فناوری']];
+let section='bikes',filter='همه';
+const tabs=document.getElementById('tabs'),filters=document.getElementById('filters'),content=document.getElementById('content'),search=document.getElementById('search');
+function card(title,desc,tag,emoji,idx){return '<article class="card" data-item="'+idx+'"><div class="emoji">'+emoji+'</div><h3>'+title+'</h3><p>'+desc+'</p><span class="tag">'+tag+'</span></article>'}
+function renderTabs(){tabs.innerHTML=sections.map(s=>'<button data-tab="'+s[0]+'" class="'+(section===s[0]?'active':'')+'">'+s[1]+'</button>').join('')}
+function render(){renderTabs();let q=search.value.trim().toLowerCase();let html='';
+if(section==='bikes'){let cats=['همه',...new Set(bikes.map(b=>b[2]))];filters.innerHTML=cats.map(c=>'<button data-filter="'+c+'" class="'+(filter===c?'active':'')+'">'+c+'</button>').join('');let arr=bikes.filter(b=>(filter==='همه'||b[2]===filter)&&b.slice(0,6).join(' ').toLowerCase().includes(q));html=arr.map((b,i)=>card(b[0],b[1]+' · '+b[2]+' · '+b[3],b[4],b[6],bikes.indexOf(b))).join('')}
+else{filters.innerHTML='';let arr=section==='engines'?engines:section==='parts'?parts:basics;arr=arr.filter(x=>x.join(' ').toLowerCase().includes(q));html=arr.map((x,i)=>card(x[0],x[1],section==='engines'?'نوع انجین':section==='parts'?'قطعه موتور':'دانش فنی',x[3],i)).join('')}
+content.className='grid';content.innerHTML=html||'<div class="empty">موردی پیدا نشد. عبارت دیگری جست‌وجو کن.</div>'}
+function detail(title,lead,desc,extra){content.className='';content.innerHTML='<div class="detail"><button class="back" id="back">← بازگشت به فهرست</button><h2>'+title+'</h2><p>'+lead+'</p>'+extra+'<h3>توضیحات بیشتر</h3><p>'+desc+'</p></div>';document.getElementById('back').onclick=render}
+tabs.addEventListener('click',e=>{let b=e.target.closest('[data-tab]');if(!b)return;section=b.dataset.tab;filter='همه';render()});
+filters.addEventListener('click',e=>{let b=e.target.closest('[data-filter]');if(!b)return;filter=b.dataset.filter;render()});
+search.addEventListener('input',render);
+content.addEventListener('click',e=>{let b=e.target.closest('[data-item]');if(!b)return;let i=+b.dataset.item;if(section==='bikes'){let x=bikes[i];detail(x[0],x[1]+' · '+x[2],x[5],'<div class="specs"><div class="spec"><small>حجم موتور</small><b>'+x[3]+'</b></div><div class="spec"><small>ساختار انجین</small><b>'+x[4]+'</b></div><div class="spec"><small>دسته</small><b>'+x[2]+'</b></div><div class="spec"><small>برند</small><b>'+x[1]+'</b></div></div>')}
+else{let arr=section==='engines'?engines:section==='parts'?parts:basics;let x=arr[i];detail(x[0],x[1],x[2],'<div class="specs"><div class="spec"><small>بخش</small><b>'+ (section==='engines'?'انواع انجین':section==='parts'?'قطعات داخلی و جانبی':'آموزش فنی')+'</b></div><div class="spec"><small>موتورنامه</small><b>راهنمای آموزشی</b></div></div>')}});
 render();
 </script></body></html>
